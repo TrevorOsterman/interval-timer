@@ -11,6 +11,8 @@ import {
   useColorScheme,
 } from 'react-native';
 
+import Boxer from './components/Boxer';
+
 export default function App() {
   const isDarkMode = useColorScheme() === 'dark';
   const jumpAnim = useRef(new Animated.Value(0)).current;
@@ -148,10 +150,7 @@ export default function App() {
         {totalSeconds > 0 ? (isRestPeriod ? 'REST' : 'WORK') : 'Interval Timer'}
       </Text>
 
-      <Animated.Image
-        source={require('./assets/boxer.png')}
-        style={[styles.image, {transform: [{translateY: jumpAnim}]}]}
-      />
+      <Boxer period={isRestPeriod ? 'rest' : 'work'} isRunning={isRunning} />
 
       {totalSeconds > 0 && (
         <Text style={[styles.timerText, {color: textColor}]}>
