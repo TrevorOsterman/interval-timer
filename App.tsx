@@ -146,7 +146,7 @@ export default function App() {
 
   return (
     <View style={[styles.container, {backgroundColor: bgColor}]}>
-      <Text style={[styles.title, {color: textColor}]}>
+      <Text style={[styles.title, styles.tiny5, {color: textColor}]}>
         {totalSeconds > 0 ? (isRestPeriod ? 'REST' : 'WORK') : 'Interval Timer'}
       </Text>
 
@@ -175,10 +175,8 @@ export default function App() {
                   placeholder="0"
                   placeholderTextColor="#999"
                 />
-                <Text style={[styles.inputLabel, {color: textColor}]}>
-                  Minutes
-                </Text>
               </View>
+              <Text style={{fontSize: 30}}>: </Text>
               <View style={styles.inputGroup}>
                 <TextInput
                   style={[styles.input, {color: textColor}]}
@@ -189,9 +187,6 @@ export default function App() {
                   placeholder="0"
                   placeholderTextColor="#999"
                 />
-                <Text style={[styles.inputLabel, {color: textColor}]}>
-                  Seconds
-                </Text>
               </View>
             </View>
           </View>
@@ -211,10 +206,9 @@ export default function App() {
                   placeholder="0"
                   placeholderTextColor="#999"
                 />
-                <Text style={[styles.inputLabel, {color: textColor}]}>
-                  Minutes
-                </Text>
               </View>
+              <Text style={{fontSize: 30}}>: </Text>
+
               <View style={styles.inputGroup}>
                 <TextInput
                   style={[styles.input, {color: textColor}]}
@@ -225,9 +219,6 @@ export default function App() {
                   placeholder="0"
                   placeholderTextColor="#999"
                 />
-                <Text style={[styles.inputLabel, {color: textColor}]}>
-                  Seconds
-                </Text>
               </View>
             </View>
           </View>
@@ -293,6 +284,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     gap: 20,
     justifyContent: 'center',
+    alignItems: 'center',
   },
   inputGroup: {
     alignItems: 'center',
@@ -335,5 +327,9 @@ const styles = StyleSheet.create({
     color: '#fff',
     fontSize: 18,
     fontWeight: '600',
+  },
+  tiny5: {
+    fontFamily: 'Tiny5-Regular',
+    fontSize: 20,
   },
 });

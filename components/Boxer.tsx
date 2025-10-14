@@ -125,7 +125,7 @@ export default function Boxer({
       animX.setValue(0);
       animY.setValue(0);
     }
-  }, [animX, animY, period]);
+  }, [animX, animY, period, isRunning]);
 
   return (
     <View style={styles.container}>
