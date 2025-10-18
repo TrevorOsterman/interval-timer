@@ -146,7 +146,7 @@ export default function App() {
 
   return (
     <View style={[styles.container, {backgroundColor: bgColor}]}>
-      <Text style={[styles.title, styles.tiny5, {color: textColor}]}>
+      <Text style={[styles.title, {color: textColor}]}>
         {totalSeconds > 0 ? (isRestPeriod ? 'REST' : 'WORK') : 'Interval Timer'}
       </Text>
 
@@ -327,9 +327,5 @@ const styles = StyleSheet.create({
     color: '#fff',
     fontSize: 18,
     fontWeight: '600',
-  },
-  tiny5: {
-    fontFamily: 'Tiny5-Regular',
-    fontSize: 20,
   },
 });

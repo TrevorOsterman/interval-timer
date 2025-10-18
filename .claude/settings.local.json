@@ -16,7 +16,18 @@
       "Bash(adb reverse:*)",
       "Bash(adb shell input keyevent:*)",
       "Bash(adb shell input tap:*)",
-      "Bash(adb shell am force-stop:*)"
+      "Bash(adb shell am force-stop:*)",
+      "Bash(dir \"assets\\fonts\\Tiny5\" /b)",
+      "Bash(dir \"android\\app\\src\\main\\assets\\fonts\" /b)",
+      "Bash(./gradlew clean)",
+      "Bash(.gradlew.bat app:installDebug -PreactNativeDevServerPort=8081)",
+      "Bash(./gradlew app:installDebug -PreactNativeDevServerPort=8081)",
+      "Bash(unzip -l app-debug.apk)",
+      "Bash(adb logcat -d)",
+      "Bash(adb shell input text \"RR\")",
+      "Bash(npm uninstall expo-font expo-asset expo-modules-core)",
+      "Bash(npm start -- --reset-cache)",
+      "Bash(./gradlew --stop)"
     ],
     "deny": [],
     "ask": []
